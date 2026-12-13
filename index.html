@@ -1,0 +1,1849 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hilltown Dental Clinic | Precision Dentistry &amp; Smile Design in Nayabazar</title>
+  <meta name="description" content="5.0-star rated dental clinic at Kaldhara Chowk, Nayabazar, Kathmandu. Pain-free root canals, orthodontic braces, dental implants, and cosmetic smile makeovers." />
+
+  <!-- Google Fonts: Cormorant Garamond & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            alabaster: '#FAF8F4',
+            porcelain: '#FFFFFF',
+            obsidian: '#14120E',
+            obsidianSoft: '#1D1A14',
+            espresso: '#1C1915',
+            muted: '#5D5447',
+            bullion: '#C59B27',
+            champagne: '#DFC06C',
+            bronze: '#8F6D13',
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+          },
+          boxShadow: {
+            'gold-soft': '0 20px 50px -15px rgba(143, 109, 19, 0.14)',
+            'gold-elevated': '0 28px 65px -12px rgba(20, 18, 14, 0.16)',
+            'gold-glow': '0 0 38px rgba(197, 155, 39, 0.30)',
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    :root {
+      --alabaster: #FAF8F4;
+      --porcelain: #FFFFFF;
+      --obsidian: #14120E;
+      --bullion: #C59B27;
+      --champagne: #DFC06C;
+      --bronze: #8F6D13;
+    }
+
+    body {
+      background-color: var(--alabaster);
+      color: #1C1915;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, .font-editorial {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+    }
+
+    /* Hairline Gold Border Utility */
+    .border-hairline-gold {
+      border-color: rgba(197, 155, 39, 0.24);
+    }
+
+    /* Metallic Gold Foil Typography */
+    .text-gold-foil {
+      background: linear-gradient(135deg, #8F6D13 0%, #C59B27 36%, #DFC06C 52%, #B5891D 78%, #8F6D13 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-size: 200% auto;
+    }
+
+    .text-gold-foil-light {
+      background: linear-gradient(135deg, #DFC06C 0%, #FFF4CC 46%, #C59B27 78%, #F2D77E 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-size: 200% auto;
+    }
+
+    /* Metallic Shimmer Sweep on Gold CTA Buttons */
+    .btn-gold-shimmer {
+      position: relative;
+      overflow: hidden;
+      background: linear-gradient(135deg, #B38619 0%, #C59B27 48%, #DFC06C 75%, #B88B1E 100%);
+      color: #14120E;
+      transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.3s ease;
+    }
+
+    .btn-gold-shimmer::after {
+      content: '';
+      position: absolute;
+      top: -50%;
+      left: -120%;
+      width: 75%;
+      height: 200%;
+      background: linear-gradient(
+        105deg,
+        rgba(255, 255, 255, 0) 0%,
+        rgba(255, 251, 232, 0.65) 50%,
+        rgba(255, 255, 255, 0) 100%
+      );
+      transform: skewX(-22deg);
+      animation: goldSweepIdle 4.8s infinite ease-in-out;
+    }
+
+    .btn-gold-shimmer:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 14px 34px -6px rgba(197, 155, 39, 0.5);
+    }
+
+    .btn-gold-shimmer:hover::after {
+      animation: goldSweepHover 0.75s ease-out forwards;
+    }
+
+    @keyframes goldSweepIdle {
+      0%, 62% { left: -120%; }
+      100% { left: 160%; }
+    }
+
+    @keyframes goldSweepHover {
+      0% { left: -120%; }
+      100% { left: 160%; }
+    }
+
+    /* Obsidian Entry Preloader Curtain */
+    #entry-curtain {
+      position: fixed;
+      inset: 0;
+      z-index: 9999;
+      background: radial-gradient(circle at 50% 45%, #231E15 0%, #14120E 74%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      transition: transform 0.9s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.6s ease;
+      will-change: transform, opacity;
+    }
+
+    #entry-curtain.curtain-lifted {
+      transform: translateY(-102%);
+      pointer-events: none;
+    }
+
+    .crest-stroke-anim {
+      stroke-dasharray: 520;
+      stroke-dashoffset: 520;
+      animation: drawGoldenCrest 1.15s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    @keyframes drawGoldenCrest {
+      to { stroke-dashoffset: 0; }
+    }
+
+    .curtain-progress-bar {
+      width: 0%;
+      animation: fillCurtainBar 1.15s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    @keyframes fillCurtainBar {
+      to { width: 100%; }
+    }
+
+    /* Hero Staggered Reveal after Curtain Lifts */
+    .hero-reveal {
+      opacity: 0;
+      transform: translateY(26px);
+      transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    body.hero-active .hero-reveal {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    body.hero-active .hero-d1 { transition-delay: 0.06s; }
+    body.hero-active .hero-d2 { transition-delay: 0.16s; }
+    body.hero-active .hero-d3 { transition-delay: 0.26s; }
+    body.hero-active .hero-d4 { transition-delay: 0.36s; }
+
+    /* Ambient Hero Orbital Rings & Float */
+    @keyframes orbitCw {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+
+    @keyframes orbitCcw {
+      from { transform: rotate(360deg); }
+      to { transform: rotate(0deg); }
+    }
+
+    @keyframes gentleFloat {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-9px); }
+    }
+
+    .animate-orbit-cw {
+      transform-origin: center;
+      animation: orbitCw 42s linear infinite;
+    }
+
+    .animate-orbit-ccw {
+      transform-origin: center;
+      animation: orbitCcw 32s linear infinite;
+    }
+
+    .animate-gentle-float {
+      animation: gentleFloat 5.2s ease-in-out infinite;
+    }
+
+    /* Scroll Reveal Animations */
+    .scroll-reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.75s cubic-bezier(0.16, 1, 0.3, 1), transform 0.75s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .scroll-reveal.is-revealed {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Luxury Card Hover */
+    .luxury-gold-card {
+      background: #FFFFFF;
+      border: 1px solid rgba(197, 155, 39, 0.24);
+      transition: transform 0.32s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.32s ease, box-shadow 0.32s ease;
+    }
+
+    .luxury-gold-card:hover {
+      transform: translateY(-4px);
+      border-color: rgba(197, 155, 39, 0.75);
+      box-shadow: 0 22px 48px -15px rgba(143, 109, 19, 0.16);
+    }
+
+    /* Modal Entrance */
+    @keyframes modalPop {
+      from { opacity: 0; transform: scale(0.95) translateY(10px); }
+      to { opacity: 1; transform: scale(1) translateY(0); }
+    }
+
+    .modal-pop {
+      animation: modalPop 0.26s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+
+    /* Subtle Ivory Micro-Lattice */
+    .ivory-lattice {
+      background-image: radial-gradient(rgba(197, 155, 39, 0.14) 1px, transparent 1px);
+      background-size: 28px 28px;
+    }
+
+    ::-webkit-scrollbar { width: 8px; }
+    ::-webkit-scrollbar-track { background: #FAF8F4; }
+    ::-webkit-scrollbar-thumb { background: #C59B27; border-radius: 9999px; }
+  </style>
+</head>
+<body class="antialiased selection:bg-bullion selection:text-obsidian pb-20 md:pb-0">
+
+  <!-- ==================== 0. OBSIDIAN & GOLD ENTRY CURTAIN PRELOADER ==================== -->
+  <div id="entry-curtain" aria-hidden="true">
+    <div class="flex flex-col items-center px-6 text-center">
+      <!-- Animated SVG Golden Tooth & Crown Crest -->
+      <div class="w-24 h-24 mb-5 relative flex items-center justify-center">
+        <svg viewBox="0 0 96 96" class="w-full h-full" fill="none">
+          <circle cx="48" cy="48" r="44" stroke="rgba(197, 155, 39, 0.28)" stroke-width="1" />
+          <!-- Sovereign Crown -->
+          <path class="crest-stroke-anim" d="M33 27L38 20L48 25L58 20L63 27H33Z" stroke="#DFC06C" stroke-width="1.6" stroke-linejoin="round" />
+          <!-- Sculpted Anatomical Tooth Silhouette -->
+          <path class="crest-stroke-anim" d="M33 34C27 34 24 41 26 49C28 57 31 64 33 74C34 79 38 80 40 74L45 59C46 56 50 56 51 59L56 74C58 80 62 79 63 74C65 64 68 57 70 49C72 41 69 34 63 34C57 34 53 37 48 37C43 37 39 34 33 34Z"
+                stroke="#C59B27" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+      </div>
+
+      <p class="text-[11px] uppercase tracking-[0.32em] text-champagne/85 font-semibold mb-1.5">Bespoke Dental &amp; Aesthetic Atelier</p>
+      <h2 id="curtain-clinic-name" class="font-editorial text-3xl sm:text-4xl font-semibold text-gold-foil-light tracking-wide">
+        Hilltown Dental Clinic
+      </h2>
+
+      <!-- Sweeping Bullion Progress Line -->
+      <div class="w-48 h-[2px] bg-white/10 rounded-full overflow-hidden mt-6">
+        <div class="curtain-progress-bar h-full bg-gradient-to-r from-bronze via-champagne to-bullion"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== 1. TOP UTILITY BAR & STICKY GLASS NAVBAR ==================== -->
+  <div class="bg-obsidian text-alabaster/90 text-[11px] sm:text-xs py-2 px-4 border-b border-hairline-gold relative z-40">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-2">
+        <span id="npt-dot" class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+        <span id="npt-hours-label" class="font-medium tracking-wide text-champagne">Checking Kathmandu Clinic Hours...</span>
+      </div>
+      <div class="hidden sm:flex items-center gap-4 text-alabaster/75">
+        <span id="topbar-loc-badge">Kaldhara Chowk, Nayabazar</span>
+        <span class="text-bullion/60">•</span>
+        <span>Sun–Fri: 9:30 AM – 7:00 PM | Sat: 10:00 AM – 4:00 PM</span>
+      </div>
+    </div>
+  </div>
+
+  <header class="sticky top-0 z-40 bg-alabaster/90 backdrop-blur-xl border-b border-hairline-gold transition-all">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <!-- Brand Monogram + Clinic Title -->
+        <a href="#top" class="flex items-center gap-3 group">
+          <div class="w-11 h-11 rounded-2xl bg-obsidian border border-bullion/55 flex items-center justify-center shadow-gold-soft group-hover:border-champagne transition-colors">
+            <span id="nav-monogram" class="font-editorial text-xl font-bold text-gold-foil-light tracking-wider">HD</span>
+          </div>
+          <div>
+            <span id="nav-clinic-title" class="font-editorial text-xl sm:text-2xl font-bold text-espresso tracking-tight block leading-none">
+              Hilltown Dental Clinic
+            </span>
+            <span id="nav-loc-sub" class="text-[10px] uppercase tracking-[0.22em] text-bronze font-bold block mt-1">
+              Kaldhara Chowk · Nayabazar
+            </span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden lg:flex items-center gap-8 text-sm font-medium text-espresso/80">
+          <a href="#matcher" class="hover:text-bronze transition-colors">Concern Matcher</a>
+          <a href="#transformations" class="hover:text-bronze transition-colors">Smile Slider</a>
+          <a href="#treatments" class="hover:text-bronze transition-colors">Treatments</a>
+          <a href="#standards" class="hover:text-bronze transition-colors">Clinical Standards</a>
+          <a href="#booking" class="hover:text-bronze transition-colors">Appointments</a>
+        </nav>
+
+        <!-- Primary Gold Book on WhatsApp CTA -->
+        <div class="flex items-center gap-2.5">
+          <a id="nav-wa-cta" href="https://wa.me/9779717518136" target="_blank" rel="noopener noreferrer"
+             class="btn-gold-shimmer inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-xs sm:text-sm font-bold shadow-sm">
+            <svg class="w-4 h-4 text-obsidian" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.758.459 3.475 1.331 4.988L2 22l5.188-1.361a9.926 9.926 0 004.843 1.258h.004c5.515 0 9.968-4.453 9.968-9.969 0-2.663-1.037-5.167-2.921-7.051A9.903 9.903 0 0012.031 2z"/>
+            </svg>
+            <span>Book on WhatsApp</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== 2. ASYMMETRIC EDITORIAL HERO ==================== -->
+  <section id="top" class="relative pt-14 pb-20 lg:pt-24 lg:pb-28 overflow-hidden ivory-lattice">
+    <div class="pointer-events-none absolute -top-24 right-0 w-[520px] h-[520px] rounded-full bg-gradient-to-br from-bullion/15 via-champagne/10 to-transparent blur-3xl"></div>
+    <div class="pointer-events-none absolute bottom-0 -left-20 w-[380px] h-[380px] rounded-full bg-gradient-to-tr from-bronze/10 to-transparent blur-3xl"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+        
+        <!-- Left Asymmetric Editorial Column (7 Cols) -->
+        <div class="lg:col-span-7 space-y-6">
+          <div class="hero-reveal hero-d1 inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-porcelain border border-hairline-gold shadow-sm">
+            <span class="w-2 h-2 rounded-full bg-bullion"></span>
+            <span id="hero-loc-eyebrow" class="text-xs font-bold uppercase tracking-[0.18em] text-bronze">
+              Kaldhara Chowk, Nayabazar, Kathmandu · Gentle Modern Dentistry
+            </span>
+          </div>
+
+          <h1 id="hero-headline" class="hero-reveal hero-d2 text-4xl sm:text-6xl lg:text-[64px] font-bold text-espresso leading-[1.06] tracking-tight">
+            Precision Dentistry &amp; <span class="italic font-semibold text-gold-foil">Aesthetic Smile Design</span> in Nayabazar.
+          </h1>
+
+          <p id="hero-subcopy" class="hero-reveal hero-d3 text-base sm:text-lg text-muted max-w-2xl leading-relaxed">
+            Experience painless single-visit root canals, invisible orthodontic aligners, Swiss-grade titanium implants, and ultrasonic smile hygiene in a calm, hospital-sterilized sanctuary.
+          </p>
+
+          <!-- Dual CTAs -->
+          <div class="hero-reveal hero-d4 flex flex-col sm:flex-row items-stretch sm:items-center gap-4 pt-2">
+            <a id="hero-wa-btn" href="https://wa.me/9779717518136" target="_blank" rel="noopener noreferrer"
+               class="btn-gold-shimmer inline-flex items-center justify-center gap-3 px-8 py-4 rounded-full font-bold text-sm shadow-gold-soft">
+              <span>Book WhatsApp Consultation</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"/>
+              </svg>
+            </a>
+            <a href="#treatments" class="inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-full bg-porcelain hover:bg-alabaster border border-hairline-gold hover:border-bullion text-espresso font-semibold text-sm transition-colors">
+              <span>Explore Treatments</span>
+              <span class="text-xs text-bronze font-bold">↓</span>
+            </a>
+          </div>
+
+          <!-- Clinical Trust Metrics -->
+          <div class="hero-reveal hero-d4 grid grid-cols-3 gap-4 pt-7 border-t border-hairline-gold max-w-xl">
+            <div>
+              <p class="font-editorial text-2xl sm:text-3xl font-bold text-espresso">100%</p>
+              <p class="text-xs text-muted mt-0.5">Class-B Autoclave Sterile</p>
+            </div>
+            <div>
+              <p class="font-editorial text-2xl sm:text-3xl font-bold text-bronze">Pain-Free</p>
+              <p class="text-xs text-muted mt-0.5">Digital Local Anesthesia</p>
+            </div>
+            <div>
+              <p id="hero-stat-rating" class="font-editorial text-2xl sm:text-3xl font-bold text-espresso">5.0 ★</p>
+              <p id="hero-stat-reviews" class="text-xs text-muted mt-0.5">48 Verified Google Reviews</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Bespoke Luxury SVG Golden Tooth/Smile Emblem Card + Floating Badges (5 Cols) -->
+        <div class="lg:col-span-5 relative flex items-center justify-center hero-reveal hero-d3">
+          <div class="relative w-full max-w-[440px] aspect-square flex items-center justify-center">
+            
+            <svg viewBox="0 0 460 460" class="w-full h-full overflow-visible" fill="none">
+              <defs>
+                <radialGradient id="goldHaloGrad" cx="50%" cy="50%" r="50%">
+                  <stop offset="0%" stop-color="#C59B27" stop-opacity="0.26"/>
+                  <stop offset="65%" stop-color="#DFC06C" stop-opacity="0.10"/>
+                  <stop offset="100%" stop-color="#FAF8F4" stop-opacity="0"/>
+                </radialGradient>
+                <linearGradient id="obsidianCardGrad" x1="115" y1="60" x2="345" y2="400" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#221D15"/>
+                  <stop offset="100%" stop-color="#14120E"/>
+                </linearGradient>
+                <linearGradient id="bullionStrokeGrad" x1="0" y1="0" x2="460" y2="460" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#DFC06C"/>
+                  <stop offset="50%" stop-color="#C59B27"/>
+                  <stop offset="100%" stop-color="#8F6D13"/>
+                </linearGradient>
+              </defs>
+
+              <!-- Ambient Golden Halo -->
+              <circle cx="230" cy="230" r="212" fill="url(#goldHaloGrad)"/>
+
+              <!-- Outer Floating Orbital Ring -->
+              <g class="animate-orbit-cw">
+                <circle cx="230" cy="230" r="202" stroke="url(#bullionStrokeGrad)" stroke-width="1.2" stroke-dasharray="6 6"/>
+                <circle cx="230" cy="28" r="4.5" fill="#C59B27"/>
+                <circle cx="230" cy="432" r="4.5" fill="#8F6D13"/>
+              </g>
+
+              <!-- Inner Counter-Rotating Ring -->
+              <g class="animate-orbit-ccw">
+                <circle cx="230" cy="230" r="165" stroke="#C59B27" stroke-opacity="0.32" stroke-width="1"/>
+                <circle cx="65" cy="230" r="4" fill="#C59B27"/>
+                <circle cx="395" cy="230" r="4" fill="#DFC06C"/>
+              </g>
+
+              <!-- Central Obsidian Sanctuary Arch -->
+              <rect x="115" y="62" width="230" height="336" rx="115" fill="#FFFFFF" stroke="#C59B27" stroke-width="1.5"/>
+              <rect x="124" y="71" width="212" height="318" rx="106" fill="url(#obsidianCardGrad)"/>
+
+              <!-- Geometric Golden Tooth, Crown & Harmonic Smile Arc Inside Arch -->
+              <g>
+                <circle cx="230" cy="208" r="78" stroke="#C59B27" stroke-opacity="0.24" stroke-width="1" stroke-dasharray="3 4"/>
+                <circle cx="230" cy="208" r="54" stroke="#DFC06C" stroke-opacity="0.35" stroke-width="1"/>
+
+                <!-- Precision Crown Above Molar -->
+                <path d="M204 134L213 121L230 130L247 121L256 134H204Z"
+                      stroke="#DFC06C" stroke-width="1.8" fill="rgba(223, 192, 108, 0.14)" stroke-linejoin="round"/>
+
+                <!-- Sculpted Golden Tooth -->
+                <path d="M192 152C176 152 168 168 173 188C178 208 184 226 189 252C191 264 201 266 206 252L219 216C222 208 238 208 241 216L254 252C259 266 269 264 271 252C276 226 282 208 287 188C292 168 284 152 268 152C254 152 243 160 230 160C217 160 206 152 192 152Z"
+                      stroke="url(#bullionStrokeGrad)" stroke-width="2.5" fill="rgba(197, 155, 39, 0.08)" stroke-linejoin="round"/>
+
+                <!-- Enamel Specular Highlight -->
+                <path d="M189 170C186 177 187 188 191 198" stroke="#FFF4CC" stroke-width="2.2" stroke-linecap="round"/>
+
+                <!-- Harmonic Smile Proportion Arcs -->
+                <path d="M162 296C196 318 264 318 298 296" stroke="#C59B27" stroke-width="2" stroke-linecap="round"/>
+                <path d="M178 312C204 328 256 328 282 312" stroke="#DFC06C" stroke-opacity="0.65" stroke-width="1.3" stroke-linecap="round"/>
+              </g>
+            </svg>
+
+            <!-- Floating 5.0 ★ Google Rating Card -->
+            <a href="#testimonials" class="animate-gentle-float absolute -bottom-4 left-1 sm:-left-6 bg-porcelain/95 backdrop-blur-md p-4 sm:p-5 rounded-3xl shadow-gold-elevated border border-bullion/45 max-w-[275px] hover:border-bullion transition-all">
+              <div class="flex items-center gap-3 mb-2">
+                <div class="w-9 h-9 rounded-full bg-alabaster border border-hairline-gold flex items-center justify-center shrink-0">
+                  <svg class="w-4 h-4" viewBox="0 0 24 24">
+                    <path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.665-5.17 3.665-9.17z"/>
+                    <path fill="#34A853" d="M12 24c3.3 0 6.08-1.09 8.1-2.96l-3.88-3.05c-1.1.74-2.51 1.18-4.22 1.18-3.25 0-6-2.19-6.98-5.14H1.01v3.14C3.05 21.2 7.24 24 12 24z"/>
+                    <path fill="#FBBC05" d="M5.02 14.03c-.25-.74-.39-1.54-.39-2.36 0-.82.14-1.62.39-2.36V6.17H1.01C.37 7.45 0 8.89 0 10.42s.37 2.97 1.01 4.25l4.01-3.14z"/>
+                    <path fill="#EA4335" d="M12 4.75c1.8 0 3.41.62 4.68 1.83l3.51-3.51C18.07 1.19 15.3 0 12 0 7.24 0 3.05 2.8 1.01 6.83l4.01 3.14c.98-2.95 3.73-5.22 6.98-5.22z"/>
+                  </svg>
+                </div>
+                <div>
+                  <div class="flex items-center gap-1.5">
+                    <span id="hero-badge-rating" class="font-bold text-sm text-espresso">5.0</span>
+                    <span class="text-bullion text-xs tracking-wider">★★★★★</span>
+                  </div>
+                  <p id="hero-badge-reviews" class="text-[11px] text-muted font-medium">48 Verified Google Reviews</p>
+                </div>
+              </div>
+              <p id="hero-badge-quote" class="font-editorial italic text-[15px] text-espresso/90 leading-snug">
+                “Completely painless root canal and scaling at Kaldhara Chowk. Gentle doctors and spotless hygiene.”
+              </p>
+            </a>
+
+            <!-- Top-Right Metric Pill -->
+            <div class="hidden sm:flex items-center gap-2 px-4 py-2 rounded-2xl bg-obsidian text-champagne border border-bullion/45 shadow-gold-soft absolute top-5 -right-3 text-xs font-semibold">
+              <span>✦</span>
+              <span>Digital 3D Smile Suite</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 3. INTERACTIVE DENTAL CONCERN MATCHER ==================== -->
+  <section id="matcher" class="py-16 lg:py-24 bg-porcelain border-y border-hairline-gold">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl mx-auto text-center mb-11 scroll-reveal">
+        <span class="text-xs font-bold uppercase tracking-[0.24em] text-bronze">Interactive Diagnostic Concierge</span>
+        <h2 class="text-3xl sm:text-5xl font-bold text-espresso mt-2">
+          Match Your <span class="italic font-semibold text-gold-foil">Dental Concern</span>
+        </h2>
+        <p class="text-sm sm:text-base text-muted mt-3">
+          Select what you are experiencing to view our clinical protocol, expected visit duration, pain-free comfort standard, and an instant pre-filled WhatsApp consultation link.
+        </p>
+      </div>
+
+      <!-- 5 Clickable Concern Tabs -->
+      <div id="concern-tabs-row" class="flex flex-wrap justify-center gap-2.5 sm:gap-3 mb-10 scroll-reveal">
+        <!-- Populated dynamically via JS -->
+      </div>
+
+      <!-- Dynamic Protocol Output Panel -->
+      <div id="concern-output-card" class="max-w-5xl mx-auto bg-alabaster rounded-3xl p-6 sm:p-10 shadow-gold-soft border border-bullion/35 scroll-reveal">
+        <!-- Populated dynamically via JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 4. INTERACTIVE BEFORE & AFTER SMILE DRAG SLIDER ==================== -->
+  <section id="transformations" class="py-16 lg:py-24 bg-obsidian text-alabaster relative overflow-hidden">
+    <div class="pointer-events-none absolute top-0 left-1/2 -translate-x-1/2 w-[620px] h-[300px] bg-bullion/10 blur-3xl rounded-full"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between mb-12 gap-6 scroll-reveal">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-[0.24em] text-champagne">Clinical Aesthetics &amp; Hygiene</span>
+          <h2 class="text-3xl sm:text-5xl font-bold text-white mt-2">
+            Before &amp; After <span class="italic font-semibold text-gold-foil-light">Smile Transformations</span>
+          </h2>
+        </div>
+
+        <!-- 3 Switchable Clinical Cases -->
+        <div id="slider-case-buttons" class="flex flex-wrap gap-2">
+          <button type="button" data-case="veneers"
+                  class="smile-case-btn px-4 py-2.5 rounded-full text-xs sm:text-sm font-bold bg-bullion text-obsidian transition-all">
+            Porcelain Veneer Smile Makeover
+          </button>
+          <button type="button" data-case="whitening"
+                  class="smile-case-btn px-4 py-2.5 rounded-full text-xs sm:text-sm font-semibold bg-obsidianSoft text-alabaster/80 border border-hairline-gold hover:border-champagne transition-all">
+            Ultrasonic Scaling &amp; Laser Whitening
+          </button>
+          <button type="button" data-case="aligners"
+                  class="smile-case-btn px-4 py-2.5 rounded-full text-xs sm:text-sm font-semibold bg-obsidianSoft text-alabaster/80 border border-hairline-gold hover:border-champagne transition-all">
+            Clear Aligner Arch Correction
+          </button>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center scroll-reveal">
+        <!-- Draggable Clip-Path Viewport (7 Cols) -->
+        <div class="lg:col-span-7">
+          <div id="smile-compare-stage"
+               class="relative w-full aspect-[16/10] rounded-3xl overflow-hidden border border-bullion/45 shadow-gold-glow select-none cursor-ew-resize bg-obsidianSoft">
+            
+            <!-- AFTER LAYER (Full Base) -->
+            <div id="smile-after-layer" class="absolute inset-0 w-full h-full"></div>
+
+            <!-- BEFORE LAYER (Clipped via clip-path) -->
+            <div id="smile-before-layer" class="absolute inset-0 w-full h-full" style="clip-path: inset(0 50% 0 0);"></div>
+
+            <!-- Corner Labels -->
+            <div class="absolute top-4 left-4 z-20 px-3.5 py-1.5 rounded-full bg-obsidian/85 backdrop-blur-md border border-white/15 text-alabaster/90 text-xs font-semibold pointer-events-none">
+              Before Treatment
+            </div>
+            <div class="absolute top-4 right-4 z-20 px-3.5 py-1.5 rounded-full bg-bullion text-obsidian text-xs font-bold pointer-events-none">
+              After Precision Care
+            </div>
+
+            <!-- Golden Drag Divider Handle -->
+            <div id="smile-drag-handle" class="absolute top-0 bottom-0 w-0.5 bg-champagne z-30 pointer-events-none shadow-[0_0_16px_rgba(223,192,108,0.9)]" style="left: 50%;">
+              <div class="absolute top-1/2 -translate-y-1/2 -translate-x-1/2 w-12 h-12 rounded-full bg-obsidian border-2 border-bullion text-champagne shadow-xl flex items-center justify-center">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M8 9l-3 3 3 3m8-6l3 3-3 3"/>
+                </svg>
+              </div>
+            </div>
+          </div>
+          <p class="text-xs text-alabaster/60 mt-3 flex items-center gap-2">
+            <span class="w-2 h-2 rounded-full bg-bullion inline-block"></span>
+            Drag or touch-slide the golden handle left and right to compare clinical results.
+          </p>
+        </div>
+
+        <!-- Case Details Card (5 Cols) -->
+        <div id="smile-case-info" class="lg:col-span-5 bg-obsidianSoft rounded-3xl p-7 sm:p-8 border border-hairline-gold space-y-5">
+          <!-- Populated dynamically via JS -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 5. FILTERABLE BENTO TREATMENT GRID & PROTOCOL MODALS ==================== -->
+  <section id="treatments" class="py-16 lg:py-24 bg-alabaster">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12 scroll-reveal">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-[0.24em] text-bronze">Comprehensive Clinical Menu</span>
+          <h2 class="text-3xl sm:text-5xl font-bold text-espresso mt-2">
+            Signature <span class="italic font-semibold text-gold-foil">Dental Treatments</span>
+          </h2>
+        </div>
+
+        <!-- 5 Category Filters -->
+        <div id="treatment-filters" class="flex flex-wrap gap-2">
+          <button type="button" data-filter="all" class="filter-pill px-4 py-2 rounded-full text-xs sm:text-sm font-bold bg-obsidian text-champagne transition-all">All Treatments</button>
+          <button type="button" data-filter="orthodontics" class="filter-pill px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-porcelain text-espresso border border-hairline-gold hover:border-bullion transition-all">Orthodontics</button>
+          <button type="button" data-filter="implants" class="filter-pill px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-porcelain text-espresso border border-hairline-gold hover:border-bullion transition-all">Implants &amp; Crowns</button>
+          <button type="button" data-filter="restorative" class="filter-pill px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-porcelain text-espresso border border-hairline-gold hover:border-bullion transition-all">Restorative &amp; RCT</button>
+          <button type="button" data-filter="cosmetic" class="filter-pill px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-porcelain text-espresso border border-hairline-gold hover:border-bullion transition-all">Cosmetic &amp; Hygiene</button>
+        </div>
+      </div>
+
+      <!-- 8-Card Bento Grid -->
+      <div id="treatments-bento" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 scroll-reveal">
+        <!-- Populated dynamically via JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 6. CLINIC STANDARDS, DOCTOR MONOGRAM FRAME & TESTIMONIALS ==================== -->
+  <section id="standards" class="py-16 lg:py-24 bg-porcelain border-y border-hairline-gold">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl mb-12 scroll-reveal">
+        <span class="text-xs font-bold uppercase tracking-[0.24em] text-bronze">Clinical Leadership &amp; Sterilization</span>
+        <h2 class="text-3xl sm:text-5xl font-bold text-espresso mt-2">
+          Hospital-Grade <span class="italic font-semibold text-gold-foil">Hygiene &amp; Gentle Care</span>
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch scroll-reveal mb-16">
+        <!-- Lead Dental Surgeon Monogram Frame (5 Cols) -->
+        <div class="lg:col-span-5 bg-obsidian text-alabaster rounded-3xl p-8 border border-bullion/45 shadow-gold-elevated flex flex-col justify-between relative overflow-hidden">
+          <svg class="absolute -top-10 -right-10 w-44 h-44 text-bullion/15 pointer-events-none" viewBox="0 0 200 200" fill="none">
+            <circle cx="100" cy="100" r="88" stroke="currentColor" stroke-width="1.5"/>
+            <circle cx="100" cy="100" r="64" stroke="currentColor" stroke-width="1" stroke-dasharray="4 4"/>
+          </svg>
+
+          <div>
+            <!-- Architectural Monogram Portrait Frame -->
+            <div class="w-full aspect-[4/3] rounded-2xl bg-obsidianSoft border border-bullion/45 flex flex-col items-center justify-center p-6 mb-6">
+              <div class="w-24 h-24 rounded-full bg-gradient-to-br from-bullion via-champagne to-bronze p-[2px] mb-3 shadow-gold-glow">
+                <div class="w-full h-full rounded-full bg-obsidian flex items-center justify-center">
+                  <span id="doctor-crest-initials" class="font-editorial text-3xl font-bold text-gold-foil-light tracking-wider">HD</span>
+                </div>
+              </div>
+              <span class="text-[11px] uppercase tracking-[0.2em] text-champagne/85 font-semibold">
+                Lead Dental Surgeon Portrait Slot
+              </span>
+            </div>
+
+            <span id="doctor-role-pill" class="inline-block px-3 py-1 rounded-full bg-bullion/15 text-champagne text-xs font-semibold mb-2">
+              Lead Dental Surgeon &amp; Implantologist
+            </span>
+            <h3 id="doctor-display-name" class="text-3xl font-bold text-white">
+              Chief Dental Specialist
+            </h3>
+            <p class="text-xs font-semibold text-champagne/90 mt-1">
+              NMC Registered Dental Surgeon · Micro-Endodontics &amp; Prosthodontics
+            </p>
+            <p class="text-sm text-alabaster/75 mt-3 leading-relaxed">
+              Committed to conservative, pain-free dentistry—preserving natural tooth structure through rotary endodontics, digital X-ray diagnostics, and transparent treatment plans.
+            </p>
+          </div>
+
+          <div class="mt-6 pt-5 border-t border-hairline-gold flex items-center justify-between text-xs text-champagne">
+            <span>Low-Radiation Digital RVG</span>
+            <span>7-Stage Autoclave Sterilization</span>
+          </div>
+        </div>
+
+        <!-- Sterilization Suite & Clinical Standards (7 Cols) -->
+        <div class="lg:col-span-7 flex flex-col justify-between gap-5">
+          <!-- Architectural Sterilization Suite Frame -->
+          <div class="bg-alabaster rounded-3xl p-6 sm:p-7 border border-bullion/35 shadow-gold-soft grid grid-cols-1 sm:grid-cols-12 gap-5 items-center">
+            <div class="sm:col-span-5 h-40 rounded-2xl bg-porcelain border border-dashed border-bullion/65 flex flex-col items-center justify-center p-4 text-center">
+              <span class="font-editorial text-2xl font-bold text-bronze">01</span>
+              <span class="text-[10px] uppercase tracking-[0.18em] text-bronze font-bold mt-1">Sterilization Suite Frame</span>
+            </div>
+            <div class="sm:col-span-7 space-y-1.5">
+              <span class="text-[11px] font-bold uppercase tracking-wider text-bronze">Zero Cross-Contamination</span>
+              <h4 class="font-editorial text-2xl font-bold text-espresso">Class-B Autoclave &amp; Pouched Instruments</h4>
+              <p class="text-xs sm:text-sm text-muted leading-relaxed">
+                Every handpiece, scaler tip, and surgical instrument undergoes ultrasonic enzymatic cleansing, medical-grade sterilization pouching, and Class-B vacuum autoclaving opened fresh in front of you.
+              </p>
+            </div>
+          </div>
+
+          <!-- Operatory & Digital Diagnostic Frame -->
+          <div class="bg-alabaster rounded-3xl p-6 sm:p-7 border border-bullion/35 shadow-gold-soft grid grid-cols-1 sm:grid-cols-12 gap-5 items-center">
+            <div class="sm:col-span-5 h-40 rounded-2xl bg-porcelain border border-dashed border-bullion/65 flex flex-col items-center justify-center p-4 text-center">
+              <span class="font-editorial text-2xl font-bold text-bronze">02</span>
+              <span class="text-[10px] uppercase tracking-[0.18em] text-bronze font-bold mt-1">Operatory Lounge Frame</span>
+            </div>
+            <div class="sm:col-span-7 space-y-1.5">
+              <span class="text-[11px] font-bold uppercase tracking-wider text-bronze">Precision &amp; Comfort</span>
+              <h4 class="font-editorial text-2xl font-bold text-espresso">Ergonomic Operatory &amp; Digital RVG Imaging</h4>
+              <p class="text-xs sm:text-sm text-muted leading-relaxed">
+                Instant chairside digital radiographs with up to 90% less radiation than conventional film, allowing precise root canal apex location and implant planning in seconds.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Verified Patient Testimonials -->
+      <div id="testimonials" class="scroll-reveal">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-[0.24em] text-bronze">Patient Feedback</span>
+            <h3 class="text-3xl sm:text-4xl font-bold text-espresso mt-1">
+              Rated <span id="reviews-inline-rating" class="text-gold-foil">5.0 ★</span> by <span id="reviews-inline-count">48</span> Verified Patients
+            </h3>
+          </div>
+          <span class="text-xs font-semibold text-muted">Kaldhara Chowk · Nayabazar · Sorhakhutte</span>
+        </div>
+
+        <div id="testimonials-grid" class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <!-- Populated dynamically via JS -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 7. SMART WHATSAPP APPOINTMENT BUILDER ==================== -->
+  <section id="booking" class="py-16 lg:py-24 bg-alabaster">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start scroll-reveal">
+        
+        <!-- Left Clinic Coordinates & Hours (5 Cols) -->
+        <div class="lg:col-span-5 space-y-6">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-[0.24em] text-bronze">Direct Reservations</span>
+            <h2 class="text-3xl sm:text-5xl font-bold text-espresso mt-2 leading-tight">
+              Book Your <span class="italic font-semibold text-gold-foil">Dental Visit</span> on WhatsApp
+            </h2>
+            <p class="text-sm text-muted mt-3 leading-relaxed">
+              Skip waiting room delays. Select your treatment, preferred day, and time window to send an instant pre-formatted appointment request directly to our clinic desk.
+            </p>
+          </div>
+
+          <div class="bg-porcelain rounded-3xl p-6 sm:p-7 border border-bullion/35 shadow-gold-soft space-y-4">
+            <div>
+              <p class="text-[11px] font-bold uppercase tracking-wider text-bronze">Clinic Address</p>
+              <p id="booking-loc-display" class="text-base font-bold text-espresso mt-0.5">Kaldhara Chowk, Nayabazar, Kathmandu</p>
+            </div>
+            <div class="pt-3 border-t border-hairline-gold">
+              <p class="text-[11px] font-bold uppercase tracking-wider text-bronze">Direct Phone &amp; WhatsApp</p>
+              <p id="booking-wa-display" class="text-base font-bold text-espresso mt-0.5">+977 971-7518136</p>
+            </div>
+            <div class="pt-3 border-t border-hairline-gold space-y-1.5 text-sm">
+              <p class="text-[11px] font-bold uppercase tracking-wider text-bronze mb-1">Opening Hours (Nepal Time)</p>
+              <div class="flex justify-between">
+                <span class="text-muted">Sunday – Friday</span>
+                <span class="font-semibold text-espresso">9:30 AM – 7:00 PM</span>
+              </div>
+              <div class="flex justify-between">
+                <span class="text-muted">Saturday</span>
+                <span class="font-semibold text-bronze">10:00 AM – 4:00 PM</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Interactive WhatsApp Form Card (7 Cols) -->
+        <div class="lg:col-span-7 bg-porcelain rounded-3xl p-7 sm:p-10 border border-bullion/45 shadow-gold-elevated">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-6">
+            <div>
+              <span class="text-xs font-bold uppercase tracking-[0.2em] text-bronze">Instant WhatsApp Scheduler</span>
+              <h3 class="text-2xl sm:text-3xl font-bold text-espresso mt-0.5">
+                Build Your Appointment Message
+              </h3>
+            </div>
+            <span class="px-3 py-1 rounded-full bg-alabaster text-bronze text-xs font-bold border border-hairline-gold">
+              Zero Wait Confirmation
+            </span>
+          </div>
+
+          <form id="whatsapp-booking-form" class="space-y-4">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label for="patient-name-input" class="block text-xs font-bold uppercase tracking-wider text-espresso/80 mb-1.5">Patient Name *</label>
+                <input type="text" id="patient-name-input" required placeholder="e.g., Suyog Shrestha"
+                       class="w-full px-4 py-3.5 rounded-2xl bg-alabaster border border-hairline-gold text-sm text-espresso focus:outline-none focus:border-bullion" />
+              </div>
+              <div>
+                <label for="treatment-select-input" class="block text-xs font-bold uppercase tracking-wider text-espresso/80 mb-1.5">Select Treatment</label>
+                <select id="treatment-select-input"
+                        class="w-full px-4 py-3.5 rounded-2xl bg-alabaster border border-hairline-gold text-sm text-espresso focus:outline-none focus:border-bullion">
+                  <option value="Pain-Free Root Canal Treatment (RCT)">Pain-Free Root Canal Treatment (RCT)</option>
+                  <option value="Orthodontic Braces / Clear Aligners">Orthodontic Braces / Clear Aligners</option>
+                  <option value="Dental Implants & Zirconia Crowns">Dental Implants &amp; Zirconia Crowns</option>
+                  <option value="Ultrasonic Scaling & Laser Teeth Whitening">Ultrasonic Scaling &amp; Laser Whitening</option>
+                  <option value="Porcelain Veneers & Smile Makeover">Porcelain Veneers &amp; Smile Makeover</option>
+                  <option value="Wisdom Tooth Extraction & Gum Care">Wisdom Tooth Extraction &amp; Gum Care</option>
+                  <option value="General Dental Checkup & Digital X-Ray">General Dental Checkup &amp; Digital X-Ray</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label for="day-select-input" class="block text-xs font-bold uppercase tracking-wider text-espresso/80 mb-1.5">Preferred Day</label>
+                <select id="day-select-input"
+                        class="w-full px-4 py-3.5 rounded-2xl bg-alabaster border border-hairline-gold text-sm text-espresso focus:outline-none focus:border-bullion">
+                  <option value="Today">Today</option>
+                  <option value="Tomorrow">Tomorrow</option>
+                  <option value="This Week (Sun – Fri)">This Week (Sun – Fri)</option>
+                  <option value="This Saturday (10:00 AM – 4:00 PM)">This Saturday (10:00 AM – 4:00 PM)</option>
+                </select>
+              </div>
+              <div>
+                <label for="time-select-input" class="block text-xs font-bold uppercase tracking-wider text-espresso/80 mb-1.5">Preferred Time Slot</label>
+                <select id="time-select-input"
+                        class="w-full px-4 py-3.5 rounded-2xl bg-alabaster border border-hairline-gold text-sm text-espresso focus:outline-none focus:border-bullion">
+                  <option value="Morning (9:30 AM – 12:30 PM)">Morning (9:30 AM – 12:30 PM)</option>
+                  <option value="Afternoon (12:30 PM – 4:00 PM)">Afternoon (12:30 PM – 4:00 PM)</option>
+                  <option value="Evening (4:00 PM – 7:00 PM)">Evening (4:00 PM – 7:00 PM)</option>
+                </select>
+              </div>
+            </div>
+
+            <!-- Live Formatted Message Preview -->
+            <div class="p-4 rounded-2xl bg-alabaster border border-hairline-gold">
+              <span class="text-[11px] font-bold uppercase tracking-wider text-bronze block mb-1">Live WhatsApp Message Preview</span>
+              <p id="wa-live-preview" class="text-xs text-espresso/85 whitespace-pre-line font-mono leading-relaxed"></p>
+            </div>
+
+            <button type="submit"
+                    class="btn-gold-shimmer w-full py-4 px-6 rounded-full font-bold text-sm sm:text-base shadow-gold-soft flex items-center justify-center gap-3">
+              <svg class="w-5 h-5 text-obsidian" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.758.459 3.475 1.331 4.988L2 22l5.188-1.361a9.926 9.926 0 004.843 1.258h.004c5.515 0 9.968-4.453 9.968-9.969 0-2.663-1.037-5.167-2.921-7.051A9.903 9.903 0 0012.031 2z"/>
+              </svg>
+              <span>Send Appointment via WhatsApp</span>
+            </button>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 8. DARK OBSIDIAN & GOLD FOOTER ==================== -->
+  <footer class="bg-obsidian text-alabaster pt-16 pb-24 md:pb-12 border-t border-hairline-gold">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-10 pb-12 border-b border-hairline-gold">
+        <div class="md:col-span-5 space-y-4">
+          <h3 id="footer-clinic-title" class="font-editorial text-3xl font-bold text-gold-foil-light">
+            Hilltown Dental Clinic
+          </h3>
+          <p class="text-sm text-alabaster/70 max-w-sm leading-relaxed">
+            Gentle, precision-driven restorative, orthodontic, and cosmetic dentistry with strict hospital-grade sterilization standards.
+          </p>
+        </div>
+
+        <div class="md:col-span-4 space-y-2 text-sm">
+          <p class="text-xs font-bold uppercase tracking-widest text-champagne mb-3">Clinic Coordinates</p>
+          <p id="footer-loc-text" class="text-alabaster/85">Kaldhara Chowk, Nayabazar, Kathmandu</p>
+          <p id="footer-wa-text" class="text-champagne font-semibold">+977 971-7518136</p>
+          <p class="text-alabaster/65 text-xs pt-1">Sun–Fri: 9:30 AM – 7:00 PM | Sat: 10:00 AM – 4:00 PM</p>
+        </div>
+
+        <div class="md:col-span-3 space-y-2 text-sm">
+          <p class="text-xs font-bold uppercase tracking-widest text-champagne mb-3">Quick Links</p>
+          <ul class="space-y-2 text-alabaster/75">
+            <li><a href="#matcher" class="hover:text-champagne transition-colors">Concern Matcher</a></li>
+            <li><a href="#transformations" class="hover:text-champagne transition-colors">Smile Drag Slider</a></li>
+            <li><a href="#treatments" class="hover:text-champagne transition-colors">Treatment Protocols</a></li>
+            <li><a href="#booking" class="hover:text-champagne transition-colors">Book on WhatsApp</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-alabaster/50">
+        <p id="footer-copy">© 2026 Hilltown Dental Clinic. All rights reserved.</p>
+        <p>Clinical care tailored individually following chairside diagnostic evaluation.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== STICKY MOBILE BOTTOM BAR ==================== -->
+  <div class="fixed bottom-0 left-0 right-0 z-40 md:hidden bg-obsidian/95 backdrop-blur-lg border-t border-hairline-gold px-3 py-2.5">
+    <div class="grid grid-cols-2 gap-2.5">
+      <a id="mobile-wa-bar" href="https://wa.me/9779717518136" target="_blank" rel="noopener noreferrer"
+         class="btn-gold-shimmer py-3 rounded-xl font-bold text-xs flex items-center justify-center gap-2">
+        <span>WhatsApp Clinic</span>
+      </a>
+      <a href="#booking"
+         class="py-3 rounded-xl bg-obsidianSoft border border-bullion/45 text-champagne font-semibold text-xs flex items-center justify-center">
+        <span>Book Slot</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- ==================== TREATMENT PROTOCOL MODAL ==================== -->
+  <div id="protocol-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-obsidian/75 backdrop-blur-sm" role="dialog" aria-modal="true">
+    <div class="bg-porcelain rounded-3xl max-w-xl w-full p-6 sm:p-8 shadow-2xl border border-bullion/50 relative modal-pop">
+      <button id="close-protocol-modal" type="button" aria-label="Close modal"
+              class="absolute top-5 right-5 w-9 h-9 rounded-full bg-alabaster hover:bg-obsidian hover:text-champagne text-espresso font-bold flex items-center justify-center transition-colors">
+        ✕
+      </button>
+      <div id="protocol-modal-content"></div>
+    </div>
+  </div>
+
+  <!-- ==================== JAVASCRIPT: MULTI-CLINIC ENGINE, ANIMATIONS & INTERACTIVITY ==================== -->
+  <script>
+    /* ========================================================================
+       1. MULTI-CLINIC NETLIFY LOOKUP & URL OVERRIDE ENGINE
+       - Default: Hilltown Dental Clinic (Kaldhara Chowk, Nayabazar)
+       - Sample Presets: ?clinic=apple | ?clinic=smile
+       - Instant URL Overrides: ?name=...&wa=...&loc=...&rating=...&reviews=...
+    ======================================================================== */
+    const CLINIC_PRESETS = {
+      default: {
+        name: 'Hilltown Dental Clinic',
+        shortLocation: 'Kaldhara Chowk · Nayabazar',
+        loc: 'Kaldhara Chowk, Nayabazar, Kathmandu',
+        waDisplay: '+977 971-7518136',
+        waRaw: '9779717518136',
+        rating: '5.0',
+        reviews: '48',
+        monogram: 'HD',
+        leadName: 'Chief Dental Specialist',
+        leadTitle: 'Lead Dental Surgeon & Implantologist',
+        testimonials: [
+          {
+            author: 'Aayush Maharjan',
+            treatment: 'Pain-Free Root Canal & Crown',
+            quote: 'Completely painless root canal and scaling at Kaldhara Chowk. Gentle doctors, clear explanation of X-rays, and spotless hygiene.'
+          },
+          {
+            author: 'Srijana Shrestha',
+            treatment: 'Ultrasonic Scaling & Polishing',
+            quote: 'Best dental experience in Nayabazar. Zero waiting time, modern equipment, and honest advice without unnecessary procedures.'
+          },
+          {
+            author: 'Rohan Gurung',
+            treatment: 'Orthodontic Braces Consultation',
+            quote: 'Very friendly and professional team. They walked me through every step of my alignment plan and made me feel completely comfortable.'
+          }
+        ]
+      },
+      apple: {
+        name: 'Apple Dental Clinic',
+        shortLocation: 'Panipokhari · Lazimpat',
+        loc: 'Panipokhari, Lazimpat, Kathmandu',
+        waDisplay: '+977 984-3196672',
+        waRaw: '9779843196672',
+        rating: '4.7',
+        reviews: '37',
+        monogram: 'AD',
+        leadName: 'Dr. Gaurav Acharya',
+        leadTitle: 'Consultant Orthodontist & Implantologist',
+        testimonials: [
+          {
+            author: 'Prashant Karki',
+            treatment: 'Orthodontic Braces',
+            quote: 'Dr. Gaurav Acharya explained every stage of my braces treatment clearly. Noticeable alignment progress within months.'
+          },
+          {
+            author: 'Nisha Adhikari',
+            treatment: 'Cosmetic Smile Restoration',
+            quote: 'Clean, welcoming clinic in Panipokhari with gentle, attentive specialists who truly care about long-term dental health.'
+          },
+          {
+            author: 'Bibek Thapa',
+            treatment: 'Scaling & Cavity Filling',
+            quote: 'Smooth, pain-free visit and transparent pricing. Easily one of the most reliable dental clinics around Lazimpat.'
+          }
+        ]
+      },
+      smile: {
+        name: 'Kathmandu Smile Studio',
+        shortLocation: 'Maharajgunj · Ring Road',
+        loc: 'Maharajgunj, Kathmandu',
+        waDisplay: '+977 980-1122334',
+        waRaw: '9779801122334',
+        rating: '4.9',
+        reviews: '64',
+        monogram: 'KS',
+        leadName: 'Senior Prosthodontist',
+        leadTitle: 'Aesthetic & Implant Dental Director',
+        testimonials: [
+          {
+            author: 'Kritika Rana',
+            treatment: 'Porcelain Veneers',
+            quote: 'Natural-looking smile makeover completed in just two visits. The attention to shade matching and comfort was extraordinary.'
+          },
+          {
+            author: 'Sandeep Joshi',
+            treatment: 'Titanium Dental Implant',
+            quote: 'Zero swelling and effortless recovery after my implant placement. Highly recommend their digital 3D workflow.'
+          },
+          {
+            author: 'Manisha Basnet',
+            treatment: 'Laser Teeth Whitening',
+            quote: 'Brightened my smile several shades in a single 45-minute session with zero sensitivity.'
+          }
+        ]
+      }
+    };
+
+    const params = new URLSearchParams(window.location.search);
+    const slug = (params.get('clinic') || 'default').toLowerCase().trim();
+    const chosenPreset = CLINIC_PRESETS[slug] || CLINIC_PRESETS.default;
+
+    // Normalize optional WhatsApp override (?wa=98XXXXXXXX or ?wa=97798XXXXXXXX)
+    let normalizedWa = (params.get('wa') || chosenPreset.waRaw).replace(/\D/g, '');
+    if (normalizedWa.length === 10 && (normalizedWa.startsWith('98') || normalizedWa.startsWith('97'))) {
+      normalizedWa = '977' + normalizedWa;
+    }
+
+    function formatDisplayPhone(rawDigits, fallbackDisplay) {
+      if (rawDigits.startsWith('977') && rawDigits.length === 13) {
+        return `+977 ${rawDigits.slice(3, 6)}-${rawDigits.slice(6)}`;
+      }
+      return fallbackDisplay;
+    }
+
+    function buildMonogram(nameText) {
+      const tokens = nameText.trim().split(/\s+/).filter(Boolean);
+      if (tokens.length >= 2) return (tokens[0][0] + tokens[1][0]).toUpperCase();
+      return nameText.slice(0, 2).toUpperCase();
+    }
+
+    const overrideName = params.get('name');
+    const overrideLoc = params.get('loc');
+    const overrideRating = params.get('rating');
+    const overrideReviews = params.get('reviews');
+
+    const ACTIVE_CLINIC = {
+      ...chosenPreset,
+      name: overrideName ? overrideName.trim() : chosenPreset.name,
+      loc: overrideLoc ? overrideLoc.trim() : chosenPreset.loc,
+      shortLocation: overrideLoc ? overrideLoc.trim() : chosenPreset.shortLocation,
+      waRaw: normalizedWa || chosenPreset.waRaw,
+      waDisplay: params.get('wa') ? formatDisplayPhone(normalizedWa, chosenPreset.waDisplay) : chosenPreset.waDisplay,
+      rating: overrideRating ? overrideRating.trim() : chosenPreset.rating,
+      reviews: overrideReviews ? overrideReviews.trim() : chosenPreset.reviews,
+      monogram: overrideName ? buildMonogram(overrideName) : chosenPreset.monogram
+    };
+
+    document.addEventListener('DOMContentLoaded', () => {
+      /* ----------------------------------------------------------------
+         2. ENTRY CURTAIN PRELOADER & STAGGERED HERO ACTIVATION
+      ---------------------------------------------------------------- */
+      const entryCurtain = document.getElementById('entry-curtain');
+      function liftEntryCurtain() {
+        if (!entryCurtain.classList.contains('curtain-lifted')) {
+          entryCurtain.classList.add('curtain-lifted');
+          document.body.classList.add('hero-active');
+        }
+      }
+      setTimeout(liftEntryCurtain, 1200);
+      setTimeout(liftEntryCurtain, 1900); // Safety fallback
+
+      /* ----------------------------------------------------------------
+         3. HYDRATE CLINIC BRANDING, LINKS & TESTIMONIALS
+      ---------------------------------------------------------------- */
+      function applyClinicData() {
+        document.title = `${ACTIVE_CLINIC.name} | Precision Dentistry & Smile Design`;
+        document.getElementById('curtain-clinic-name').textContent = ACTIVE_CLINIC.name;
+        document.getElementById('nav-monogram').textContent = ACTIVE_CLINIC.monogram;
+        document.getElementById('nav-clinic-title').textContent = ACTIVE_CLINIC.name;
+        document.getElementById('nav-loc-sub').textContent = ACTIVE_CLINIC.shortLocation;
+        document.getElementById('topbar-loc-badge').textContent = ACTIVE_CLINIC.shortLocation;
+        document.getElementById('hero-loc-eyebrow').textContent = `${ACTIVE_CLINIC.loc} · Gentle Modern Dentistry`;
+
+        if (overrideLoc) {
+          const areaShort = ACTIVE_CLINIC.loc.split(',')[0];
+          document.getElementById('hero-headline').innerHTML =
+            `Precision Dentistry &amp; <span class="italic font-semibold text-gold-foil">Aesthetic Smile Design</span> in ${areaShort}.`;
+        }
+
+        document.getElementById('hero-stat-rating').textContent = `${ACTIVE_CLINIC.rating} ★`;
+        document.getElementById('hero-stat-reviews').textContent = `${ACTIVE_CLINIC.reviews} Verified Google Reviews`;
+        document.getElementById('hero-badge-rating').textContent = ACTIVE_CLINIC.rating;
+        document.getElementById('hero-badge-reviews').textContent = `${ACTIVE_CLINIC.reviews} Verified Google Reviews`;
+        document.getElementById('hero-badge-quote').textContent = `“${ACTIVE_CLINIC.testimonials[0].quote}”`;
+
+        document.getElementById('doctor-crest-initials').textContent = ACTIVE_CLINIC.monogram;
+        document.getElementById('doctor-role-pill').textContent = ACTIVE_CLINIC.leadTitle;
+        document.getElementById('doctor-display-name').textContent = ACTIVE_CLINIC.leadName;
+
+        document.getElementById('reviews-inline-rating').textContent = `${ACTIVE_CLINIC.rating} ★`;
+        document.getElementById('reviews-inline-count').textContent = ACTIVE_CLINIC.reviews;
+
+        document.getElementById('booking-loc-display').textContent = ACTIVE_CLINIC.loc;
+        document.getElementById('booking-wa-display').textContent = ACTIVE_CLINIC.waDisplay;
+        document.getElementById('footer-clinic-title').textContent = ACTIVE_CLINIC.name;
+        document.getElementById('footer-loc-text').textContent = ACTIVE_CLINIC.loc;
+        document.getElementById('footer-wa-text').textContent = ACTIVE_CLINIC.waDisplay;
+        document.getElementById('footer-copy').textContent = `© 2026 ${ACTIVE_CLINIC.name}. All rights reserved.`;
+
+        const quickWaHref = `https://wa.me/${ACTIVE_CLINIC.waRaw}?text=${encodeURIComponent(
+          `Namaste ${ACTIVE_CLINIC.name}! I would like to book a dental consultation.`
+        )}`;
+        document.getElementById('nav-wa-cta').href = quickWaHref;
+        document.getElementById('hero-wa-btn').href = quickWaHref;
+        document.getElementById('mobile-wa-bar').href = quickWaHref;
+
+        // Render 3 Patient Testimonials
+        const testGrid = document.getElementById('testimonials-grid');
+        testGrid.innerHTML = ACTIVE_CLINIC.testimonials.map(t => `
+          <div class="luxury-gold-card rounded-3xl p-7 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-4">
+                <span class="text-bullion text-sm tracking-wider">★★★★★</span>
+                <span class="text-[11px] font-bold px-3 py-1 rounded-full bg-alabaster text-bronze border border-hairline-gold">${t.treatment}</span>
+              </div>
+              <p class="font-editorial italic text-xl sm:text-2xl text-espresso leading-relaxed">
+                “${t.quote}”
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-hairline-gold flex items-center gap-3">
+              <div class="w-10 h-10 rounded-full bg-obsidian text-champagne font-editorial font-bold flex items-center justify-center text-lg border border-bullion/40">
+                ${t.author.charAt(0)}
+              </div>
+              <div>
+                <p class="text-sm font-bold text-espresso">${t.author}</p>
+                <p class="text-xs text-muted">Verified Google Review · ${ACTIVE_CLINIC.shortLocation}</p>
+              </div>
+            </div>
+          </div>
+        `).join('');
+      }
+      applyClinicData();
+
+      /* ----------------------------------------------------------------
+         4. LIVE NEPAL TIME (UTC+5:45) CLINIC HOURS BADGE
+         Sun–Fri: 9:30 AM – 7:00 PM | Sat: 10:00 AM – 4:00 PM
+      ---------------------------------------------------------------- */
+      function refreshKathmanduHours() {
+        try {
+          const now = new Date();
+          const utcTime = now.getTime() + (now.getTimezoneOffset() * 60000);
+          const nptDate = new Date(utcTime + (5 * 3600000) + (45 * 60000));
+
+          const dayIndex = nptDate.getDay(); // 0 = Sun, 6 = Sat
+          const currentMinutes = nptDate.getHours() * 60 + nptDate.getMinutes();
+
+          const openMinutes = (dayIndex === 6) ? (10 * 60) : (9 * 60 + 30);
+          const closeMinutes = (dayIndex === 6) ? (16 * 60) : (19 * 60);
+          const isOpen = currentMinutes >= openMinutes && currentMinutes < closeMinutes;
+
+          const dotEl = document.getElementById('npt-dot');
+          const labelEl = document.getElementById('npt-hours-label');
+
+          if (isOpen) {
+            const closeStr = (dayIndex === 6) ? '4:00 PM' : '7:00 PM';
+            dotEl.className = 'w-2 h-2 rounded-full bg-emerald-400 animate-pulse';
+            labelEl.textContent = `Open Now in Kathmandu · Closes ${closeStr} NPT`;
+          } else {
+            const nextOpenStr = (dayIndex === 5 && currentMinutes >= closeMinutes) ? '10:00 AM' : '9:30 AM';
+            dotEl.className = 'w-2 h-2 rounded-full bg-champagne';
+            labelEl.textContent = `Opens ${nextOpenStr} NPT · Priority WhatsApp Booking Active`;
+          }
+        } catch (err) {
+          console.error('NPT status error:', err);
+        }
+      }
+      refreshKathmanduHours();
+      setInterval(refreshKathmanduHours, 60000);
+
+      /* ----------------------------------------------------------------
+         5. INTERACTIVE DENTAL CONCERN MATCHER (5 TABS)
+      ---------------------------------------------------------------- */
+      const dentalConcerns = [
+        {
+          id: 'rct',
+          tab: 'Toothache & Root Canal',
+          badge: 'Single-Visit Micro-Endodontics',
+          title: 'Pain-Free Rotary Root Canal & Ceramic Crown Protection',
+          protocol: 'Digital RVG X-Ray + Buffered Local Anesthesia + Nickel-Titanium Rotary RCT',
+          description: 'Eliminates deep nerve infection and throbbing toothache comfortably—saving your natural tooth with electronic apex precision and a custom zirconia crown.',
+          duration: '45 – 60 Minutes (1–2 Visits)',
+          comfort: '100% Pain-Free Buffered Anesthesia Guarantee',
+          bookingOption: 'Pain-Free Root Canal Treatment (RCT)'
+        },
+        {
+          id: 'braces',
+          tab: 'Crooked Teeth & Braces',
+          badge: 'Precision Orthodontics',
+          title: 'Self-Ligating Ceramic Braces & Invisible Clear Aligners',
+          protocol: '3D Bite & Arch Analysis + Low-Friction Ceramic Brackets or Clear Aligner Trays',
+          description: 'Corrects crowding, gaps, and bite misalignment gently without bulky metal discomfort—tailored for students and working professionals.',
+          duration: '30 Min Monthly Check-Ins',
+          comfort: 'Smooth Low-Profile Brackets · Zero Wire Irritation',
+          bookingOption: 'Orthodontic Braces / Clear Aligners'
+        },
+        {
+          id: 'implants',
+          tab: 'Missing Teeth & Implants',
+          badge: 'Permanent Tooth Replacement',
+          title: 'Swiss-Grade Titanium Dental Implants & Zirconia Bridges',
+          protocol: 'Digital Bone & Occlusion Mapping + Keyhole Titanium Implant Placement',
+          description: 'Replaces missing teeth with permanent, natural-feeling roots that preserve jawbone strength and restore full chewing power without grinding neighboring teeth.',
+          duration: '45 Min Placement Visit',
+          comfort: 'Minimally Invasive Keyhole Technique',
+          bookingOption: 'Dental Implants & Zirconia Crowns'
+        },
+        {
+          id: 'scaling',
+          tab: 'Stained Teeth & Scaling',
+          badge: 'Preventive Hygiene & Brightening',
+          title: 'Ultrasonic Piezo Scaling, Air-Flow Polishing & Laser Whitening',
+          protocol: 'Gentle Ultrasonic Tartar Removal + Enamel-Safe Micro-Polishing & Whitening Gel',
+          description: 'Removes stubborn tea, coffee, and tobacco stains along with sub-gingival plaque—leaving gums healthy and teeth visibly brighter in one lunch-hour visit.',
+          duration: '35 – 45 Minutes',
+          comfort: 'Zero-Sensitivity Warm Water Piezo Tip',
+          bookingOption: 'Ultrasonic Scaling & Laser Whitening'
+        },
+        {
+          id: 'wisdom',
+          tab: 'Wisdom Tooth & Gum Care',
+          badge: 'Gentle Oral Surgery & Periodontics',
+          title: 'Painless Wisdom Tooth Removal & Laser Gum Therapy',
+          protocol: 'Targeted Nerve Block + Atraumatic Micro-Elevation & PRF Healing Support',
+          description: 'Resolves impacted wisdom tooth pain, swollen gums, and bleeding smoothly with minimal post-procedure swelling and rapid recovery.',
+          duration: '30 – 45 Minutes',
+          comfort: 'Atraumatic Extraction · Rapid Recovery Protocol',
+          bookingOption: 'Wisdom Tooth Extraction & Gum Care'
+        }
+      ];
+
+      const tabsRowEl = document.getElementById('concern-tabs-row');
+      const outputCardEl = document.getElementById('concern-output-card');
+      let selectedConcernId = 'rct';
+
+      function renderConcernMatcher() {
+        tabsRowEl.innerHTML = dentalConcerns.map(c => {
+          const active = c.id === selectedConcernId;
+          return `
+            <button type="button" data-concern="${c.id}"
+                    class="concern-tab-pill px-5 py-3 rounded-full text-xs sm:text-sm font-semibold transition-all ${
+                      active
+                        ? 'bg-obsidian text-champagne border border-bullion shadow-gold-soft scale-[1.02]'
+                        : 'bg-alabaster text-espresso border border-hairline-gold hover:border-bullion'
+                    }">
+              ${c.tab}
+            </button>
+          `;
+        }).join('');
+
+        const item = dentalConcerns.find(c => c.id === selectedConcernId);
+        const waHref = `https://wa.me/${ACTIVE_CLINIC.waRaw}?text=${encodeURIComponent(
+          `Namaste ${ACTIVE_CLINIC.name}! I checked your Concern Matcher and would like to consult regarding: ${item.bookingOption}.`
+        )}`;
+
+        outputCardEl.innerHTML = `
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+            <div class="lg:col-span-8 space-y-4">
+              <span class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-porcelain text-bronze text-xs font-bold uppercase tracking-wider border border-hairline-gold">
+                ✦ ${item.badge}
+              </span>
+              <h3 class="text-2xl sm:text-4xl font-bold text-espresso leading-tight">
+                ${item.title}
+              </h3>
+              <p class="text-xs sm:text-sm font-bold text-bronze">
+                Clinical Protocol: ${item.protocol}
+              </p>
+              <p class="text-sm text-muted leading-relaxed">
+                ${item.description}
+              </p>
+              <div class="flex flex-wrap gap-3 pt-2">
+                <div class="px-4 py-2.5 rounded-2xl bg-porcelain border border-hairline-gold">
+                  <span class="text-[11px] text-muted block">Visit Duration</span>
+                  <span class="text-xs sm:text-sm font-bold text-espresso">${item.duration}</span>
+                </div>
+                <div class="px-4 py-2.5 rounded-2xl bg-porcelain border border-hairline-gold">
+                  <span class="text-[11px] text-muted block">Comfort Standard</span>
+                  <span class="text-xs sm:text-sm font-bold text-bronze">${item.comfort}</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="lg:col-span-4 bg-porcelain rounded-2xl p-6 border border-bullion/35 flex flex-col justify-between space-y-4">
+              <div>
+                <p class="text-[11px] font-bold uppercase tracking-wider text-bronze mb-1">Direct Clinic Desk</p>
+                <p class="text-sm font-medium text-espresso leading-relaxed">
+                  Message ${ACTIVE_CLINIC.name} directly on WhatsApp to reserve a priority chair slot.
+                </p>
+              </div>
+              <div class="space-y-2.5">
+                <a href="${waHref}" target="_blank" rel="noopener noreferrer"
+                   class="btn-gold-shimmer w-full py-3.5 px-5 rounded-full text-xs sm:text-sm font-bold flex items-center justify-center gap-2">
+                  <span>Consult on WhatsApp</span>
+                  <span>→</span>
+                </a>
+                <button type="button" onclick="selectBookingTreatment('${item.bookingOption}')"
+                        class="w-full py-2.5 px-4 rounded-full bg-alabaster hover:bg-porcelain border border-hairline-gold text-espresso text-xs font-semibold transition-colors">
+                  Pre-fill Appointment Form
+                </button>
+              </div>
+            </div>
+          </div>
+        `;
+
+        document.querySelectorAll('.concern-tab-pill').forEach(btn => {
+          btn.addEventListener('click', () => {
+            selectedConcernId = btn.getAttribute('data-concern');
+            renderConcernMatcher();
+          });
+        });
+      }
+      renderConcernMatcher();
+
+      /* ----------------------------------------------------------------
+         6. INTERACTIVE BEFORE & AFTER SMILE DRAG SLIDER (3 SVG CASES)
+      ---------------------------------------------------------------- */
+      const smileCases = {
+        veneers: {
+          title: 'Porcelain Veneer Smile Makeover',
+          duration: '2 Visits · 7 Days',
+          outcome: 'Harmonic Golden-Ratio Proportions & Translucent Enamel',
+          summary: 'Ultra-thin hand-layered lithium disilicate veneers close diastema spacing, lengthen worn incisal edges, and harmonize tooth symmetry with natural enamel translucency.',
+          beforeSvg: `
+            <svg viewBox="0 0 800 500" class="w-full h-full object-cover" preserveAspectRatio="xMidYMid slice">
+              <rect width="800" height="500" fill="#231D17"/>
+              <!-- Gumline Arch -->
+              <path d="M90 165 Q400 105 710 165 L710 215 Q400 165 90 215 Z" fill="#A65A5A"/>
+              <!-- Uneven, Gapped & Slightly Chipped Teeth -->
+              <g stroke="#8E7B63" stroke-width="2">
+                <rect x="135" y="190" width="64" height="112" rx="14" fill="#DFD1B4" transform="rotate(-4 167 246)"/>
+                <rect x="212" y="180" width="76" height="126" rx="14" fill="#E3D5B8"/>
+                <!-- Central Incisors with Diastema Gap & Chipped Edge -->
+                <path d="M302 172 H384 V308 L365 300 L345 310 H302 Z" fill="#E6D8BC"/>
+                <path d="M416 172 H498 V310 H416 Z" fill="#E3D5B8"/>
+                <rect x="512" y="180" width="76" height="124" rx="14" fill="#DFD1B4"/>
+                <rect x="602" y="190" width="64" height="110" rx="14" fill="#D8C9AA" transform="rotate(4 634 245)"/>
+              </g>
+              <text x="400" y="455" text-anchor="middle" fill="#DFC06C" font-family="Plus Jakarta Sans" font-size="14" font-weight="700">CENTRAL SPACING · UNEVEN INCISAL EDGES</text>
+            </svg>
+          `,
+          afterSvg: `
+            <svg viewBox="0 0 800 500" class="w-full h-full object-cover" preserveAspectRatio="xMidYMid slice">
+              <rect width="800" height="500" fill="#181510"/>
+              <!-- Sculpted Coral-Pink Gumline -->
+              <path d="M90 165 Q400 102 710 165 L710 212 Q400 158 90 212 Z" fill="#C97676"/>
+              <!-- Symmetric Porcelain Veneer Arch -->
+              <g stroke="#DFC06C" stroke-width="1.5">
+                <rect x="132" y="186" width="68" height="118" rx="18" fill="#FAF7F0"/>
+                <rect x="206" y="176" width="82" height="132" rx="18" fill="#FCFBF7"/>
+                <rect x="294" y="168" width="102" height="146" rx="20" fill="#FFFFFF"/>
+                <rect x="404" y="168" width="102" height="146" rx="20" fill="#FFFFFF"/>
+                <rect x="512" y="176" width="82" height="132" rx="18" fill="#FCFBF7"/>
+                <rect x="600" y="186" width="68" height="118" rx="18" fill="#FAF7F0"/>
+              </g>
+              <!-- Specular Porcelain Luster -->
+              <line x1="318" y1="190" x2="318" y2="275" stroke="#DFC06C" stroke-width="2.5" stroke-linecap="round" opacity="0.55"/>
+              <line x1="428" y1="190" x2="428" y2="275" stroke="#DFC06C" stroke-width="2.5" stroke-linecap="round" opacity="0.55"/>
+              <text x="400" y="455" text-anchor="middle" fill="#FFF4CC" font-family="Plus Jakarta Sans" font-size="14" font-weight="700">GOLDEN-RATIO PORCELAIN VENEERS · SEAMLESS SYMMETRY</text>
+            </svg>
+          `
+        },
+        whitening: {
+          title: 'Ultrasonic Scaling & Laser Whitening',
+          duration: '1 Visit · 45 Minutes',
+          outcome: 'Up to 6 Shades Brighter · Zero Tartar Buildup',
+          summary: 'Gentle piezoelectric ultrasonic scaling clears calculus along the gum margin, followed by desensitizing laser whitening for radiant, stain-free enamel.',
+          beforeSvg: `
+            <svg viewBox="0 0 800 500" class="w-full h-full object-cover" preserveAspectRatio="xMidYMid slice">
+              <rect width="800" height="500" fill="#241D16"/>
+              <path d="M100 168 Q400 112 700 168 L700 215 Q400 168 100 215 Z" fill="#9E4F4F"/>
+              <!-- Yellowed Enamel + Gumline Calculus Deposits -->
+              <g stroke="#8A7353" stroke-width="2">
+                <rect x="145" y="186" width="72" height="118" rx="16" fill="#D5BC84"/>
+                <rect x="225" y="176" width="82" height="130" rx="16" fill="#D9C18A"/>
+                <rect x="315" y="170" width="82" height="138" rx="18" fill="#DEC792"/>
+                <rect x="403" y="170" width="82" height="138" rx="18" fill="#DEC792"/>
+                <rect x="493" y="176" width="82" height="130" rx="16" fill="#D9C18A"/>
+                <rect x="583" y="186" width="72" height="118" rx="16" fill="#D5BC84"/>
+              </g>
+              <!-- Tartar Collar Marks -->
+              <path d="M232 182 Q266 196 300 182 M322 176 Q356 192 390 176 M410 176 Q444 192 478 176 M500 182 Q534 196 568 182"
+                    stroke="#A67E38" stroke-width="5" stroke-linecap="round" fill="none"/>
+              <text x="400" y="455" text-anchor="middle" fill="#DFC06C" font-family="Plus Jakarta Sans" font-size="14" font-weight="700">EXTRINSIC STAINING · GINGIVAL CALCULUS COLLARS</text>
+            </svg>
+          `,
+          afterSvg: `
+            <svg viewBox="0 0 800 500" class="w-full h-full object-cover" preserveAspectRatio="xMidYMid slice">
+              <rect width="800" height="500" fill="#181510"/>
+              <path d="M100 168 Q400 112 700 168 L700 212 Q400 162 100 212 Z" fill="#CC7A7A"/>
+              <g stroke="#DFC06C" stroke-width="1.4">
+                <rect x="145" y="186" width="72" height="118" rx="16" fill="#F9F7F2"/>
+                <rect x="225" y="176" width="82" height="130" rx="16" fill="#FCFBF8"/>
+                <rect x="315" y="170" width="82" height="138" rx="18" fill="#FFFFFF"/>
+                <rect x="403" y="170" width="82" height="138" rx="18" fill="#FFFFFF"/>
+                <rect x="493" y="176" width="82" height="130" rx="16" fill="#FCFBF8"/>
+                <rect x="583" y="186" width="72" height="118" rx="16" fill="#F9F7F2"/>
+              </g>
+              <!-- Radiant Starburst Glint -->
+              <path d="M356 205 L360 218 L373 222 L360 226 L356 239 L352 226 L339 222 L352 218 Z" fill="#C59B27"/>
+              <text x="400" y="455" text-anchor="middle" fill="#FFF4CC" font-family="Plus Jakarta Sans" font-size="14" font-weight="700">POLISHED ENAMEL LUSTER · HEALTHY PINK GINGIVA</text>
+            </svg>
+          `
+        },
+        aligners: {
+          title: 'Clear Aligner Arch Correction',
+          duration: '6 – 10 Months · Invisible Trays',
+          outcome: 'Aligned Bite & Crowding Resolution Without Metal Wires',
+          summary: 'Custom 3D-printed clear orthodontic aligners gradually guide rotated and crowded anterior teeth into a broad, balanced arch with zero dietary restrictions.',
+          beforeSvg: `
+            <svg viewBox="0 0 800 500" class="w-full h-full object-cover" preserveAspectRatio="xMidYMid slice">
+              <rect width="800" height="500" fill="#231D17"/>
+              <path d="M110 175 Q400 120 690 175 L690 220 Q400 170 110 220 Z" fill="#A65A5A"/>
+              <!-- Rotated & Overlapping Anterior Teeth -->
+              <g stroke="#8E7B63" stroke-width="2">
+                <rect x="160" y="192" width="74" height="114" rx="15" fill="#E5D9C0" transform="rotate(-10 197 249)"/>
+                <rect x="242" y="174" width="82" height="130" rx="16" fill="#EFE5D1" transform="rotate(8 283 239)"/>
+                <rect x="318" y="184" width="88" height="132" rx="16" fill="#E3D5B8" transform="rotate(-7 362 250)"/>
+                <rect x="398" y="172" width="88" height="136" rx="16" fill="#F2E9D8" transform="rotate(9 442 240)"/>
+                <rect x="480" y="186" width="82" height="126" rx="16" fill="#E5D9C0" transform="rotate(-8 521 249)"/>
+                <rect x="566" y="192" width="74" height="114" rx="15" fill="#DFD1B4" transform="rotate(10 603 249)"/>
+              </g>
+              <text x="400" y="455" text-anchor="middle" fill="#DFC06C" font-family="Plus Jakarta Sans" font-size="14" font-weight="700">ANTERIOR CROWDING · ROTATED INCISOR AXIS</text>
+            </svg>
+          `,
+          afterSvg: `
+            <svg viewBox="0 0 800 500" class="w-full h-full object-cover" preserveAspectRatio="xMidYMid slice">
+              <rect width="800" height="500" fill="#181510"/>
+              <path d="M100 165 Q400 105 700 165 L700 212 Q400 160 100 212 Z" fill="#C97676"/>
+              <!-- Straight, Aligned Arch with Translucent Aligner Rim -->
+              <g stroke="#DFC06C" stroke-width="1.5">
+                <rect x="142" y="186" width="72" height="118" rx="17" fill="#FAF7F0"/>
+                <rect x="220" y="176" width="82" height="130" rx="17" fill="#FCFBF7"/>
+                <rect x="308" y="168" width="90" height="142" rx="19" fill="#FFFFFF"/>
+                <rect x="404" y="168" width="90" height="142" rx="19" fill="#FFFFFF"/>
+                <rect x="500" y="176" width="82" height="130" rx="17" fill="#FCFBF7"/>
+                <rect x="588" y="186" width="72" height="118" rx="17" fill="#FAF7F0"/>
+              </g>
+              <!-- Clear Aligner Contour Line -->
+              <path d="M136 184 Q400 152 664 184 L664 316 Q400 326 136 316 Z"
+                    stroke="#FFF4CC" stroke-width="1.6" stroke-dasharray="6 4" fill="rgba(255,244,204,0.06)"/>
+              <text x="400" y="455" text-anchor="middle" fill="#FFF4CC" font-family="Plus Jakarta Sans" font-size="14" font-weight="700">HARMONIC ARCH ALIGNMENT · CLEAR TRAY PRECISION</text>
+            </svg>
+          `
+        }
+      };
+
+      const compareStageEl = document.getElementById('smile-compare-stage');
+      const beforeLayerEl = document.getElementById('smile-before-layer');
+      const afterLayerEl = document.getElementById('smile-after-layer');
+      const dragHandleEl = document.getElementById('smile-drag-handle');
+      const caseInfoEl = document.getElementById('smile-case-info');
+      let draggingSlider = false;
+
+      function loadSmileCase(caseKey) {
+        const c = smileCases[caseKey];
+        beforeLayerEl.innerHTML = c.beforeSvg;
+        afterLayerEl.innerHTML = c.afterSvg;
+
+        const bookCaseHref = `https://wa.me/${ACTIVE_CLINIC.waRaw}?text=${encodeURIComponent(
+          `Namaste ${ACTIVE_CLINIC.name}! I would like to book a consultation for ${c.title}.`
+        )}`;
+
+        caseInfoEl.innerHTML = `
+          <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-bullion/15 text-champagne text-xs font-bold border border-hairline-gold">
+            ✦ Clinical Case Showcase
+          </span>
+          <h3 class="text-2xl sm:text-3xl font-bold text-white leading-tight">${c.title}</h3>
+          <div class="grid grid-cols-2 gap-3">
+            <div class="p-3.5 rounded-2xl bg-obsidian border border-hairline-gold">
+              <span class="text-[11px] text-alabaster/60 block">Timeline</span>
+              <span class="text-xs sm:text-sm font-bold text-white">${c.duration}</span>
+            </div>
+            <div class="p-3.5 rounded-2xl bg-obsidian border border-hairline-gold">
+              <span class="text-[11px] text-alabaster/60 block">Clinical Result</span>
+              <span class="text-xs sm:text-sm font-bold text-champagne">${c.outcome}</span>
+            </div>
+          </div>
+          <p class="text-sm text-alabaster/75 leading-relaxed">${c.summary}</p>
+          <a href="${bookCaseHref}" target="_blank" rel="noopener noreferrer"
+             class="btn-gold-shimmer w-full py-3.5 px-5 rounded-full text-xs sm:text-sm font-bold flex items-center justify-center gap-2">
+            <span>Book Smile Consultation</span>
+            <span>→</span>
+          </a>
+        `;
+
+        document.querySelectorAll('.smile-case-btn').forEach(btn => {
+          const isCurrent = btn.getAttribute('data-case') === caseKey;
+          btn.className = isCurrent
+            ? 'smile-case-btn px-4 py-2.5 rounded-full text-xs sm:text-sm font-bold bg-bullion text-obsidian transition-all'
+            : 'smile-case-btn px-4 py-2.5 rounded-full text-xs sm:text-sm font-semibold bg-obsidianSoft text-alabaster/80 border border-hairline-gold hover:border-champagne transition-all';
+        });
+      }
+
+      function moveSlider(clientX) {
+        const bounds = compareStageEl.getBoundingClientRect();
+        let percent = ((clientX - bounds.left) / bounds.width) * 100;
+        percent = Math.max(4, Math.min(96, percent));
+        beforeLayerEl.style.clipPath = `inset(0 ${100 - percent}% 0 0)`;
+        dragHandleEl.style.left = `${percent}%`;
+      }
+
+      compareStageEl.addEventListener('mousedown', (e) => {
+        draggingSlider = true;
+        moveSlider(e.clientX);
+      });
+      window.addEventListener('mousemove', (e) => {
+        if (draggingSlider) moveSlider(e.clientX);
+      });
+      window.addEventListener('mouseup', () => {
+        draggingSlider = false;
+      });
+
+      compareStageEl.addEventListener('touchstart', (e) => {
+        draggingSlider = true;
+        if (e.touches[0]) moveSlider(e.touches[0].clientX);
+      }, { passive: true });
+      compareStageEl.addEventListener('touchmove', (e) => {
+        if (draggingSlider && e.touches[0]) moveSlider(e.touches[0].clientX);
+      }, { passive: true });
+      compareStageEl.addEventListener('touchend', () => {
+        draggingSlider = false;
+      });
+
+      document.querySelectorAll('.smile-case-btn').forEach(btn => {
+        btn.addEventListener('click', () => loadSmileCase(btn.getAttribute('data-case')));
+      });
+
+      loadSmileCase('veneers');
+
+      /* ----------------------------------------------------------------
+         7. FILTERABLE BENTO TREATMENT GRID (8 CARDS) & PROTOCOL MODAL
+      ---------------------------------------------------------------- */
+      const treatmentsList = [
+        {
+          id: 'rotary-rct',
+          category: 'restorative',
+          catName: 'Restorative & RCT',
+          title: 'Pain-Free Rotary Root Canal',
+          subtitle: 'Single-Visit Micro-Endodontics',
+          time: '45 Mins',
+          featured: true,
+          summary: 'Saves infected or painful teeth comfortably using buffered anesthesia, digital apex locators, and flexible rotary instrumentation.',
+          step1: 'Digital RVG X-ray diagnosis and painless buffered local anesthesia so you feel zero discomfort.',
+          step2: 'Precision cleaning and shaping of root canals with nickel-titanium rotary files and antibacterial irrigation.',
+          step3: 'Biocompatible 3D obturation sealing followed by protective zirconia crown preparation.'
+        },
+        {
+          id: 'titanium-implants',
+          category: 'implants',
+          catName: 'Implants & Crowns',
+          title: 'Swiss-Grade Dental Implants',
+          subtitle: 'Permanent Natural-Feel Tooth Roots',
+          time: '45 Mins',
+          featured: true,
+          summary: 'Replaces single or multiple missing teeth with biocompatible titanium fixtures topped with custom-shaded zirconia crowns.',
+          step1: '3D bone density evaluation and digital prosthetic positioning for ideal bite load.',
+          step2: 'Minimally invasive keyhole placement of biocompatible medical-grade titanium implant fixture.',
+          step3: 'Osseointegration healing phase followed by precision abutment and lifelike zirconia crown placement.'
+        },
+        {
+          id: 'ceramic-braces',
+          category: 'orthodontics',
+          catName: 'Orthodontics',
+          title: 'Self-Ligating Ceramic Braces',
+          subtitle: 'Discreet Low-Friction Alignment',
+          time: '30 Mins',
+          featured: false,
+          summary: 'Tooth-colored sapphire and ceramic brackets that align crowded teeth faster and more gently than traditional metal braces.',
+          step1: 'Comprehensive facial, bite, and arch photographs with digital orthodontic treatment mapping.',
+          step2: 'Bonding of stain-resistant translucent ceramic brackets with gentle memory-alloy archwires.',
+          step3: 'Periodic comfort adjustments and custom clear retainers to lock in your aligned smile.'
+        },
+        {
+          id: 'clear-aligners',
+          category: 'orthodontics',
+          catName: 'Orthodontics',
+          title: 'Invisible Clear Aligners',
+          subtitle: 'Removable 3D-Engineered Trays',
+          time: '30 Mins',
+          featured: false,
+          summary: 'Virtually invisible, removable custom aligner trays that straighten teeth without brackets, wires, or food restrictions.',
+          step1: 'Precision arch impression and 3D tooth movement simulation showing your final smile preview.',
+          step2: 'Delivery of sequenced medical-grade BPA-free clear aligners worn 20–22 hours daily.',
+          step3: 'Quick progress reviews every 6 weeks with zero emergency wire pokes.'
+        },
+        {
+          id: 'zirconia-crowns',
+          category: 'implants',
+          catName: 'Implants & Crowns',
+          title: 'Monolithic Zirconia Crowns',
+          subtitle: 'Metal-Free High-Strength Ceramics',
+          time: '40 Mins',
+          featured: false,
+          summary: 'Ultra-durable, natural-translucency zirconia crowns and bridges crafted to restore fractured or root-canal treated teeth.',
+          step1: 'Conservative tooth preparation preserving healthy enamel and dentin margins.',
+          step2: 'Digital shade matching against adjacent teeth under natural daylight calibration.',
+          step3: 'Precision CAD/CAM milled zirconia crown bonded seamlessly for natural chewing comfort.'
+        },
+        {
+          id: 'laser-whitening',
+          category: 'cosmetic',
+          catName: 'Cosmetic & Hygiene',
+          title: 'Ultrasonic Scaling & Whitening',
+          subtitle: 'Piezo Tartar Care & Brightening',
+          time: '45 Mins',
+          featured: false,
+          summary: 'Gentle ultrasonic plaque removal and desensitizing enamel whitening that lifts years of tea, coffee, and spice staining.',
+          step1: 'Warm-water piezoelectric ultrasonic scaling to clear calculus above and below the gumline.',
+          step2: 'Micro-fine prophy polishing to smooth enamel surfaces and resist future plaque buildup.',
+          step3: 'Optional pH-balanced whitening gel activation with nano-hydroxyapatite sensitivity shield.'
+        },
+        {
+          id: 'porcelain-veneers',
+          category: 'cosmetic',
+          catName: 'Cosmetic & Hygiene',
+          title: 'Porcelain Smile Veneers',
+          subtitle: 'Custom Golden-Ratio Aesthetics',
+          time: '50 Mins',
+          featured: false,
+          summary: 'Ultra-thin ceramic shells bonded to front teeth to correct stubborn discoloration, chips, or gaps in two visits.',
+          step1: 'Digital smile proportion design previewing tooth length, width, and contour harmony.',
+          step2: 'Minimal enamel preparation (0.3–0.5mm) with temporary aesthetic mock-up protection.',
+          step3: 'Permanent adhesive bonding of hand-glazed porcelain veneers for lasting brilliance.'
+        },
+        {
+          id: 'composite-bonding',
+          category: 'restorative',
+          catName: 'Restorative & RCT',
+          title: 'Tooth-Colored Composite Fillings',
+          subtitle: 'Mercury-Free Biomimetic Restorations',
+          time: '30 Mins',
+          featured: false,
+          summary: 'Invisible nano-hybrid resin restorations that repair cavities and chipped edges while matching your exact natural tooth shade.',
+          step1: 'Gentle caries removal under magnification while preserving healthy surrounding tooth structure.',
+          step2: 'Multi-layer biomimetic shade layering with nano-ceramic composite resin.',
+          step3: 'LED light curing and anatomical occlusal sculpting so your bite feels completely natural.'
+        }
+      ];
+
+      const bentoContainerEl = document.getElementById('treatments-bento');
+      const modalBackdropEl = document.getElementById('protocol-modal');
+      const modalContentEl = document.getElementById('protocol-modal-content');
+      const closeModalBtn = document.getElementById('close-protocol-modal');
+      let currentFilter = 'all';
+
+      function renderBentoGrid() {
+        const visibleTreatments = currentFilter === 'all'
+          ? treatmentsList
+          : treatmentsList.filter(t => t.category === currentFilter);
+
+        bentoContainerEl.innerHTML = visibleTreatments.map(t => `
+          <div class="rounded-3xl p-6 sm:p-7 flex flex-col justify-between transition-all duration-300 ${
+            t.featured
+              ? 'bg-obsidian text-alabaster border border-bullion/55 shadow-gold-elevated hover:-translate-y-1'
+              : 'luxury-gold-card text-espresso'
+          }">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-4">
+                <span class="px-3 py-1 rounded-full text-[11px] font-bold uppercase tracking-wider ${
+                  t.featured ? 'bg-bullion/15 text-champagne border border-hairline-gold' : 'bg-alabaster text-bronze'
+                }">
+                  ${t.catName}
+                </span>
+                <span class="text-xs font-medium ${t.featured ? 'text-alabaster/65' : 'text-muted'}">
+                  ⏱ ${t.time}
+                </span>
+              </div>
+
+              <h3 class="text-2xl font-bold leading-snug mb-1">
+                ${t.title}
+              </h3>
+              <p class="text-xs font-bold mb-3.5 ${t.featured ? 'text-champagne' : 'text-bronze'}">
+                ${t.subtitle}
+              </p>
+              <p class="text-xs sm:text-sm leading-relaxed ${t.featured ? 'text-alabaster/75' : 'text-muted'}">
+                ${t.summary}
+              </p>
+            </div>
+
+            <div class="mt-6 pt-4 border-t border-hairline-gold flex items-center justify-between gap-2">
+              <button type="button" data-modal-id="${t.id}"
+                      class="open-protocol-btn text-xs font-bold inline-flex items-center gap-1 ${
+                        t.featured ? 'text-champagne hover:text-white' : 'text-espresso hover:text-bronze'
+                      } transition-colors">
+                <span>Procedure Steps</span>
+                <span>+</span>
+              </button>
+
+              <a href="https://wa.me/${ACTIVE_CLINIC.waRaw}?text=${encodeURIComponent(`Namaste ${ACTIVE_CLINIC.name}! I would like to book an appointment for ${t.title}.`)}"
+                 target="_blank" rel="noopener noreferrer"
+                 class="px-3.5 py-2 rounded-full text-xs font-bold transition-colors ${
+                   t.featured
+                     ? 'btn-gold-shimmer'
+                     : 'bg-alabaster text-espresso hover:bg-obsidian hover:text-champagne'
+                 }">
+                Book →
+              </a>
+            </div>
+          </div>
+        `).join('');
+
+        document.querySelectorAll('.open-protocol-btn').forEach(btn => {
+          btn.addEventListener('click', () => {
+            const treatment = treatmentsList.find(item => item.id === btn.getAttribute('data-modal-id'));
+            if (treatment) showProtocolModal(treatment);
+          });
+        });
+      }
+
+      function showProtocolModal(t) {
+        const directWaLink = `https://wa.me/${ACTIVE_CLINIC.waRaw}?text=${encodeURIComponent(
+          `Namaste ${ACTIVE_CLINIC.name}! I would like to schedule: ${t.title}.`
+        )}`;
+
+        modalContentEl.innerHTML = `
+          <span class="inline-block px-3 py-1 rounded-full bg-alabaster text-bronze text-xs font-bold uppercase tracking-wider mb-3 border border-hairline-gold">
+            ${t.catName} · ${t.time}
+          </span>
+          <h3 class="text-3xl font-bold text-espresso leading-tight">${t.title}</h3>
+          <p class="text-sm font-bold text-bronze mt-1 mb-4">${t.subtitle}</p>
+
+          <div class="space-y-3 mb-6">
+            <div class="p-4 rounded-2xl bg-alabaster border border-hairline-gold">
+              <p class="text-[11px] font-bold uppercase tracking-wider text-bronze mb-1">Step 01 · Diagnostic Evaluation</p>
+              <p class="text-xs sm:text-sm text-espresso leading-relaxed">${t.step1}</p>
+            </div>
+            <div class="p-4 rounded-2xl bg-alabaster border border-hairline-gold">
+              <p class="text-[11px] font-bold uppercase tracking-wider text-bronze mb-1">Step 02 · Precision Clinical Care</p>
+              <p class="text-xs sm:text-sm text-espresso leading-relaxed">${t.step2}</p>
+            </div>
+            <div class="p-4 rounded-2xl bg-alabaster border border-hairline-gold">
+              <p class="text-[11px] font-bold uppercase tracking-wider text-bronze mb-1">Step 03 · Finishing &amp; Protection</p>
+              <p class="text-xs sm:text-sm text-espresso leading-relaxed">${t.step3}</p>
+            </div>
+          </div>
+
+          <div class="flex flex-col sm:flex-row gap-3">
+            <a href="${directWaLink}" target="_blank" rel="noopener noreferrer"
+               class="btn-gold-shimmer flex-1 py-3.5 px-5 rounded-full text-xs sm:text-sm font-bold text-center">
+              Book Directly on WhatsApp →
+            </a>
+            <button type="button" onclick="transferModalToForm('${t.title}')"
+                    class="py-3.5 px-5 rounded-full bg-alabaster hover:bg-porcelain text-espresso text-xs sm:text-sm font-semibold border border-hairline-gold transition-colors">
+              Use Booking Builder
+            </button>
+          </div>
+        `;
+        modalBackdropEl.classList.remove('hidden');
+        modalBackdropEl.classList.add('flex');
+      }
+
+      function hideProtocolModal() {
+        modalBackdropEl.classList.add('hidden');
+        modalBackdropEl.classList.remove('flex');
+      }
+
+      closeModalBtn.addEventListener('click', hideProtocolModal);
+      modalBackdropEl.addEventListener('click', (e) => {
+        if (e.target === modalBackdropEl) hideProtocolModal();
+      });
+
+      document.querySelectorAll('.filter-pill').forEach(btn => {
+        btn.addEventListener('click', () => {
+          currentFilter = btn.getAttribute('data-filter');
+          document.querySelectorAll('.filter-pill').forEach(b => {
+            const active = b.getAttribute('data-filter') === currentFilter;
+            b.className = active
+              ? 'filter-pill px-4 py-2 rounded-full text-xs sm:text-sm font-bold bg-obsidian text-champagne transition-all'
+              : 'filter-pill px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-porcelain text-espresso border border-hairline-gold hover:border-bullion transition-all';
+          });
+          renderBentoGrid();
+        });
+      });
+
+      renderBentoGrid();
+
+      /* ----------------------------------------------------------------
+         8. SMART WHATSAPP APPOINTMENT BUILDER
+      ---------------------------------------------------------------- */
+      const bookingFormEl = document.getElementById('whatsapp-booking-form');
+      const nameFieldEl = document.getElementById('patient-name-input');
+      const treatmentFieldEl = document.getElementById('treatment-select-input');
+      const dayFieldEl = document.getElementById('day-select-input');
+      const timeFieldEl = document.getElementById('time-select-input');
+      const livePreviewEl = document.getElementById('wa-live-preview');
+
+      function composeWhatsAppText() {
+        const patient = nameFieldEl.value.trim() || '[Your Name]';
+        const treatment = treatmentFieldEl.value;
+        const day = dayFieldEl.value;
+        const slot = timeFieldEl.value;
+        return `Namaste ${ACTIVE_CLINIC.name}! ✨\nI would like to book a dental appointment:\n• Patient: ${patient}\n• Treatment: ${treatment}\n• Preferred Day: ${day}\n• Time Window: ${slot}`;
+      }
+
+      function syncLivePreview() {
+        livePreviewEl.textContent = composeWhatsAppText();
+      }
+
+      [nameFieldEl, treatmentFieldEl, dayFieldEl, timeFieldEl].forEach(input => {
+        input.addEventListener('input', syncLivePreview);
+        input.addEventListener('change', syncLivePreview);
+      });
+      syncLivePreview();
+
+      bookingFormEl.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const waUrl = `https://wa.me/${ACTIVE_CLINIC.waRaw}?text=${encodeURIComponent(composeWhatsAppText())}`;
+        window.open(waUrl, '_blank', 'noopener,noreferrer');
+      });
+
+      window.selectBookingTreatment = function(optionLabel) {
+        const opts = Array.from(treatmentFieldEl.options);
+        const found = opts.find(o => o.value.toLowerCase().includes(optionLabel.split(' ')[0].toLowerCase()));
+        if (found) {
+          treatmentFieldEl.value = found.value;
+        } else {
+          treatmentFieldEl.add(new Option(optionLabel, optionLabel, true, true));
+        }
+        syncLivePreview();
+        document.getElementById('booking').scrollIntoView({ behavior: 'smooth' });
+      };
+
+      window.transferModalToForm = function(title) {
+        hideProtocolModal();
+        window.selectBookingTreatment(title);
+      };
+
+      /* ----------------------------------------------------------------
+         9. INTERSECTION OBSERVER SCROLL REVEAL
+      ---------------------------------------------------------------- */
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-revealed');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12 });
+
+      document.querySelectorAll('.scroll-reveal').forEach(el => observer.observe(el));
+    });
+  </script>
+</body>
+</html>
