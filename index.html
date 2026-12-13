@@ -1845,5 +1845,52 @@
       document.querySelectorAll('.scroll-reveal').forEach(el => observer.observe(el));
     });
   </script>
-<script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script><script>if(window.netlifyIdentity){window.netlifyIdentity.on("init",u=>{if(!u){window.netlifyIdentity.on("login",()=>{document.location.href="/admin/";});}});}</script></body>
+<script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script><script>if(window.netlifyIdentity){window.netlifyIdentity.on("init",u=>{if(!u){window.netlifyIdentity.on("login",()=>{document.location.href="/admin/";});}});}</script><script id="cms-live-loader">
+(async function () {
+  try {
+    const res = await fetch('/content.json?t=' + Date.now(), { cache: 'no-store' });
+    if (!res.ok) return;
+    const data = await res.json();
+
+    if (data.phone) {
+      const digits = data.phone.replace(/\D/g, '');
+      const waNum = digits.length === 10 ? '977' + digits : digits;
+      ['booking-wa-display', 'footer-wa-text'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.textContent = data.phone;
+      });
+      document.querySelectorAll('a[href*="wa.me/"]').forEach(a => {
+        a.href = a.href.replace(/wa\.me\/\d+/, 'wa.me/' + waNum);
+      });
+    }
+
+    if (data.hours) {
+      document.querySelectorAll('span, p').forEach(el => {
+        if (el.children.length === 0 && /Sun[–-]Fri:/i.test(el.textContent)) {
+          el.textContent = data.hours;
+        }
+      });
+    }
+
+    if (Array.isArray(data.treatments) && data.treatments.length) {
+      const bento = document.getElementById('treatments-bento');
+      if (bento && !document.getElementById('cms-fee-strip')) {
+        const strip = document.createElement('div');
+        strip.id = 'cms-fee-strip';
+        strip.className = 'mb-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4';
+        strip.innerHTML = data.treatments.map(item => `
+          <div class="flex items-center justify-between px-5 py-4 rounded-2xl bg-porcelain border border-hairline-gold shadow-sm">
+            <span class="font-semibold text-sm text-espresso">${item.name || ''}</span>
+            <span class="font-bold text-sm text-bronze whitespace-nowrap ml-3">${item.price || ''}</span>
+          </div>
+        `).join('');
+        bento.parentNode.insertBefore(strip, bento);
+      }
+    }
+  } catch (e) {
+    console.warn('CMS sync skipped:', e);
+  }
+})();
+</script>
+</body>
 </html>
