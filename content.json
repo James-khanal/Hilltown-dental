@@ -1,10 +1,19 @@
 {
   "phone": "+977 971-7518136",
   "hours": "Sun - Fri: 9:00 AM - 6:00 PM",
-  "hero_image": "",
+  "hero_image": "https://hilltown-dental.netlify.app/",
   "treatments": [
-    { "name": "Scaling & Polishing", "price": "NPR 1,500" },
-    { "name": "Root Canal Treatment", "price": "NPR 6,000" },
-    { "name": "Dental Implant", "price": "NPR 45,000" }
+    {
+      "name": "Scaling & Polishing",
+      "price": "NPR 2500"
+    },
+    {
+      "name": "Root Canal Treatment",
+      "price": "NPR 6,000"
+    },
+    {
+      "name": "Dental Implant",
+      "price": "NPR 45,000"
+    }
   ]
 }
